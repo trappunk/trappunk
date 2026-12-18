@@ -8,8 +8,8 @@ I bridge frontier AI research and human-centric creative systems—turning raw m
 
 ### What I Do
 
-- **Meta — Technical Artist, AI Video Pipelines (2026–Present):** Lead rapid prototyping and end-to-end AI video pipeline systems for Facebook products, operating at an R&D velocity that consistently outpaces standard production cycles while collaborating daily with engineering teams on architecture and delivery.
-- **Google Labs / Veo & Omni Tooling (2025–Present):** Built custom tooling on top of **Veo** and **Omni** to push short-clip generative video into **long-form film production**; dogfooded unreleased Google Labs creative tools, filed bug reports, and demoed workflows directly in 1:1s with Google / DeepMind team members.
+- **Meta — Technical Artist, AI Video Pipelines (2026–Present):** Built nearly **100 creative tools and showcase applications** on top of **Veo** and **Omni** generative video engines for Facebook products, operating at an R&D velocity that consistently outpaced standard production cycles.
+- **Google Labs / Lyria, Veo & Omni Tooling (2025–Present):** Early collaborator/dogfooder on **Lyria** and Google Labs creative tools (1:1s and demos with Google / DeepMind team members); built **ALIGNMENT_OS** and custom **Veo/Omni + Gemini TTS + Three.js** pipelines for long-form synthetic film production.
 - **Mercor — AI Red Teamer & Safety Evaluator (2025–Present):** Design adversarial evaluations, safety-probing/over-refusal boundary sets, and QC review workflows across frontier LLMs, Text-to-Image, Text-to-Video, and agentic systems.
 - **Reject Worldwide / Reject Radio — Founder & Creative Director (2020–Present):** Architect Gemini-native web platforms, real-time 3D/audio interactive media (`Three.js`, `WebAudio`, `MediaPipe`), and AI-driven cultural experiences.
 
