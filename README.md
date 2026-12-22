@@ -19,10 +19,10 @@ An artist who builds the machine that makes the art—then uses it to make work 
 
 | Project | Focus | Link |
 | :--- | :--- | :--- |
-| **Generative Art & 3D Systems** | Interactive WebGL, 2027 Audio-Reactive Showreel & Local Cluster | [trappunk.github.io](https://trappunk.github.io/) |
-| **Digital Business Card & Hub** | Creative Technologist Lead Hub & Resume | [philjonesbizcard.netlify.app](https://philjonesbizcard.netlify.app/) |
+| **Portfolio Hub & Flip Card** | Creative Technologist Lead Hub & Resume | [trappunk.github.io](https://trappunk.github.io/) |
+| **Generative Art & 3D Systems** | Interactive Three.js Liquid-Metal Showcase & 2027 Showreel | [trappunk.github.io/work](https://trappunk.github.io/work/) |
+| **AI Safety & Agentic Security** | Adversarial Red Teaming & Eval Harnesses | [trappunk.github.io/safety](https://trappunk.github.io/safety/) |
 | **Reject Radio** | Live 60-Track Audio-Reactive 3D Visualizer & Hub | [rejectradio.com](https://www.rejectradio.com/) |
-| **AI Safety & Agentic Security** | Adversarial Red Teaming & Eval Harnesses | [philjonessys.netlify.app](https://philjonessys.netlify.app/) |
 
 ---
 
